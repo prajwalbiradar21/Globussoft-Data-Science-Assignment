@@ -1,0 +1,8 @@
+{
+  "model_name": "buffalo_l",
+  "threshold": 0.55,
+  "det_size": [
+    640,
+    640
+  ]
+}
