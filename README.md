@@ -7,12 +7,12 @@ Project Structure
 ```text
 Globussoft-Data-Science-Assignment/
 │
-├── Task1/
+├── Task 1/
 │   ├── main.py
 │   ├── requirements.txt
 │   └── amazon_laptops_YYYYMMDD_HHMMSS.csv
 │
-├── task2/
+├── Task 2/
 │   ├── train.py
 │   ├── requirements.txt
 │   ├── predict.py
@@ -40,8 +40,8 @@ Title, Image URL, Rating, Price, Result Type (Ad / Organic)
 ## Run
 
 ```bash
-cd task1
-python amazon_scraper.py
+cd Task 1
+python main.py
 ```
 
 ### Output: 
@@ -50,7 +50,7 @@ python amazon_scraper.py
 amazon_laptops_20260701_113045.csv
 ``` 
 
-amazon_laptops_YYYYMMDD_HHMMSS.csv saved in the task1/ folder.
+amazon_laptops_YYYYMMDD_HHMMSS.csv saved in the Task 1/ folder.
 
 The scraper waits 2–5 seconds between page turns to mimic human browsing behaviour.
 
@@ -84,7 +84,7 @@ Image 2
 ## Step 1 — Prepare the model
 
 ```bash
-cd "Task 2"
+cd Task 2
 python train.py
 ```
 
@@ -147,7 +147,7 @@ Upload two face images and test the endpoint directly from the browser.
 
 ---
 
-# Notes
-The scraper collects 5 pages by default. Change pages=5 in scrape_laptops() to scrape more.
+### Notes
+- The scraper collects 3 pages by default. Change pages=3 in scrape_laptops() to scrape more.
 
-The FutureWarning about estimate printed in the terminal is from InsightFace internally — it does not affect results and can be ignored.
+- The FutureWarning about estimate printed in the terminal is from InsightFace internally — it does not affect results and can be ignored.
