@@ -3,14 +3,18 @@
 A Python-based project covering two tasks — Amazon product scraping and face verification via a FastAPI service.
 
 Project Structure
-globussoft/
+
+```text
+Globussoft-Data-Science-Assignment/
 │
-├── task1/
-│   ├── amazon_scraper.py
+├── Task1/
+│   ├── main.py
+│   ├── requirements.txt
 │   └── amazon_laptops_YYYYMMDD_HHMMSS.csv
 │
 ├── task2/
 │   ├── train.py
+│   ├── requirements.txt
 │   ├── predict.py
 │   └── app.py
 │
@@ -20,16 +24,17 @@ globussoft/
 │   ├── person2.jpg            # different person A
 │   └── person3.jpg            # different person B
 │
-├── requirements.txt
 └── README.md
+```
 
+---
 
-## Task 1 - Amazon Laptop Scraper
+# Task 1 - Amazon Laptop Scraper
 
-### Objective
+## Objective
 Scrapes laptop listings from amazon.in and saves results to a timestamped CSV file.
 
-### Extracted details 
+## Extracted details 
 Title, Image URL, Rating, Price, Result Type (Ad / Organic)
 
 ## Run
